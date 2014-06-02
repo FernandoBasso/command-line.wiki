@@ -7,3 +7,4 @@ Print lines that contain <code>yoda</code>:
     grep 'yoda' users.txt
 
 
+`foo` and `bar`
